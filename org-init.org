@@ -8412,6 +8412,12 @@ Show folder structure as foldable tree, also allowing for diffs on folders with 
 	:ensure t)
 #+END_SRC
 
+*** emeld
+
+https://github.com/captainflasmr/emeld
+
+Directory diff tool.
+
 ** Getting things done
 
 *** Pomodoro technique
