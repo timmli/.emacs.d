@@ -2405,7 +2405,10 @@ format specified in `citeproc-fmt--formatters-alist`."
 				 ;; Use entry types of MUSS
 				 (bibtex-BibTeX-entry-alist bibtex-biblatex-entry-alist)
 				 ;; Use BibLaTeX-to-CSL mapping
-				 (citeproc-bt--to-csl-types-alist citeproc-blt-to-csl-types-alist)
+				 ;; FIXME: Do not redefine variables for this! 
+				 (citeproc-bt--to-csl-types-alist 
+					(mapcar (lambda (x) (cons (symbol-name (car x)) (cdr x)))
+									(remq 10 citeproc-blt-to-csl-types-alist)))
 				 (item-getter (citeproc-itemgetter-from-bibtex bibtex-bibliography))
 				 (proc (citeproc-create csl-file item-getter locale-getter))
 				 (citation (citeproc-citation-create :cites `(((id . ,bibtex-key)))))
