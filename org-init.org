@@ -15743,7 +15743,7 @@ Don't ask for the path when searching for files:
 	("1" bjm/org-headline-to-top :color pink)
 	("*" org-cycle-list-bullet :color pink)
 	("#" hydra-org-table/body)
-	("v" org-toggle-inline-images)
+	("v" org-drawio-link-preview)
 	("\\" tl/org-toggle-overlays)
 	("^" org-sort)
 	("C-n" org-next-visible-heading :color pink)
